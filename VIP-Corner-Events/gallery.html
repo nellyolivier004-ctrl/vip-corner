@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | VIP Corner Events</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 2rem;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">VIP Corner Events</div>
+      <ul class="nav-links">
+        <li><a href="indexi.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <h1>Our Gallery</h1>
+    <p>Take a look at some of our past events.</p>
+  </section>
+
+  <section class="gallery-grid">
+    <img src="assets/images/event1.jpeg" alt="Event 1">
+    <img src="assets/images/event2.jpeg" alt="Event 2">
+    <img src="assets/images/event3.jpeg" alt="Event 3">
+    <img src="assets/images/event4.jpeg" alt="Event 4">
+  </section>
+
+  <footer>
+    <p>© 2025 VIP Corner Events | All Rights Reserved</p>
+  </footer>
+  <!-- Floating Contact Bar -->
+<div class="floating-contact">
+  <div class="contact-info">
+    <p>📍 Avenue de la Science, Galerie Le Leader, No 1.42</p>
+    <a href="https://wa.me/2579555713" target="_blank">📞 +257 955 5713</a>
+  </div>
+</div>
+  <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/25779555713" class="whatsapp-float" target="_blank">
+  <img src="assets/images/whatsapp.jpeg" alt="WhatsApp">
+</a>
+</body>
+</html>

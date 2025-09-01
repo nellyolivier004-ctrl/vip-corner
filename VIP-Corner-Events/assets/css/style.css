@@ -1,0 +1,250 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Segoe UI", sans-serif;
+    background: #0d0d0d;
+    color: #fff;
+    line-height: 1.6;
+  }
+  
+  /* Navbar */
+  header {
+    background: #111;
+    padding: 1rem 2rem;
+  }
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: gold;
+  }
+  .nav-links {
+    list-style: none;
+    display: flex;
+  }
+  .nav-links li {
+    margin-left: 20px;
+  }
+  .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  .nav-links a:hover,
+  .nav-links .active {
+    color: gold;
+  }
+  
+  /* Hero */
+  .hero {
+    height: 90vh;
+    background: url('../images/event-bg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+  }
+  .hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+  .hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  }
+  .btn {
+    background: gold;
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    color: #111;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  .btn:hover {
+    background: #fff;
+    color: #111;
+  }
+  
+  /* Highlights */
+  .highlights {
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+  .highlights h2 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: gold;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+  .card {
+    background: #1a1a1a;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    transition: transform 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-10px);
+  }
+  
+  /* Footer */
+  footer {
+    background: #111;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    color: #aaa;
+  }
+
+/* General responsive settings */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Navbar */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* makes menu wrap on small screens */
+}
+
+nav ul li {
+  margin: 5px 10px;
+}
+
+/* Gallery */
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.gallery-container img {
+  width: 100%;
+  height: auto; /* keeps proper scaling */
+  border-radius: 12px;
+}
+
+/* Mobile-specific tweaks */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  #gallery {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}
+/* WhatsApp floating button */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  border-radius: 50%;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  transition: transform 0.2s ease-in-out;
+}
+
+.whatsapp-float img {
+  width: 35px;
+  height: 35px;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+/* Contact section map */
+.map-container {
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+/* Floating contact bar */
+.floating-contact {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #000; /* Black background */
+  color: #FFD700;   /* Gold text */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 0;
+  z-index: 1000;
+  font-weight: bold;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.5);
+}
+
+.floating-contact a {
+  color: #FFD700; /* Gold color */
+  text-decoration: none;
+  margin-left: 15px;
+  transition: color 0.2s;
+}
+
+.floating-contact a:hover {
+  color: #fff;
+}
+
+.floating-contact p {
+  margin: 0;
+}
+@media (max-width: 768px) {
+  .floating-contact {
+    flex-direction: column;
+    padding: 10px 5px;
+  }
+
+  .floating-contact a {
+    margin-left: 0;
+    margin-top: 5px;
+  }
+}
